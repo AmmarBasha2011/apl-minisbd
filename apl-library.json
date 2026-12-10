@@ -3,7 +3,7 @@
  "package": "minisbd",
  "version": "1.0.0",
  "title": "مكتبة minisbd للغة APL",
- "description": "مكتبة minisbd للغة APL. كلمات عربية للغة APL تلف حزمة minisbd.",
+ "description": "تحديد حدود الجمل بسرعة بأسماء عربية: تقسيم الفقرات إلى جمل.",
  "entry": "minisbd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
